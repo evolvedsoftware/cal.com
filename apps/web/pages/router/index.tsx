@@ -9,7 +9,7 @@ import PageWrapper from "@components/PageWrapper";
 
 import { getServerSideProps } from "../../server/lib/router/getServerSideProps";
 
-export default function Router({ form, message, errorMessage }: inferSSRProps<typeof getServerSideProps>) {
+export const Router = ({ form, message, errorMessage }: inferSSRProps<typeof getServerSideProps>) => {
   return (
     <>
       <Head>
@@ -30,6 +30,8 @@ export default function Router({ form, message, errorMessage }: inferSSRProps<ty
     </>
   );
 }
+
+export default Router;
 
 Router.PageWrapper = PageWrapper;
 

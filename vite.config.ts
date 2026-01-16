@@ -7,6 +7,8 @@ export default defineConfig({
   resolve: {
     alias: {
       '@components': resolve(__dirname, 'apps/web/components'),
+      '~': resolve(__dirname, 'apps/web/modules'),
+      '@lib': resolve(__dirname, 'apps/web/lib'),
     },
   },
   test: {

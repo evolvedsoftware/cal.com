@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeAll, vi } from 'vitest';
-import { GET, POST } from '../../../../../../../../../../apps/web/app/api/trpc/googleWorkspace/[trpc]/route';
+import { GET, POST } from '../../../../../../../app/api/trpc/googleWorkspace/[trpc]/route';
 
 // Mock the underlying createNextApiHandler used by the route
 vi.mock('@calcom/trpc/server/createNextApiHandler', () => ({

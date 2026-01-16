@@ -1,4 +1,5 @@
 type RequestOptions = {
+  headers?: Record<string, any>;
   cookies?: Record<string, any>;
   type: 'app' | 'pages';
   method: string;
@@ -21,10 +22,12 @@ export async function invokeHandler(
   const req: any = {
     method,
     query,
-    body,
+    ...(method !== 'GET' && method !== 'HEAD' ? { body } : {}),
     // Provide minimal properties used by handlers
-    headers: {},
+    headers: opts.headers || {},
     cookies: opts.cookies || {},
+    // Provide text() method for App Router handlers expecting raw body string
+    text: async () => typeof body === 'string' ? body : JSON.stringify(body),
   };
 
   let statusCode: number | undefined;
@@ -40,6 +43,10 @@ export async function invokeHandler(
       statusCode = code;
       return this;
     },
+    setHeader(name: string, value: any) {
+      // no-op for tracing headers
+      return this;
+    },
     json(data: any) {
       responseBody = data;
       return this;
@@ -51,7 +58,18 @@ export async function invokeHandler(
   };
 
   // Call the handler (may be async)
-  await handler(req, res);
-
-  return { status: statusCode, body: responseBody };
+  const result = await handler(req, res);
+  // If handler returns a NextResponse (App Router), extract JSON body
+  let finalBody = responseBody;
+  if (finalBody === undefined && result && typeof (result as any).json === 'function') {
+    // result is a Response; attempt to read json
+    try {
+      finalBody = await (result as any).json();
+    } catch {
+      finalBody = result;
+    }
+  } else if (finalBody === undefined) {
+    finalBody = result;
+  }
+  return { status: statusCode, body: finalBody };
 }

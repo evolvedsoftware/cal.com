@@ -1,0 +1,1 @@
+module.exports = { markdownToSafeHTML: (input) => `<p>${input}</p>` };

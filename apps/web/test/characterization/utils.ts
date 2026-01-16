@@ -37,7 +37,7 @@ export async function invokeHandler(
 
     await (handler as PagesHandler)(req, res);
     
-    let responseBody = res._getData();
+    let responseBody = (res as any).body ?? (res as any)._getData?.();
     // Ensure responseBody is a string for JSON parsing
     if (typeof responseBody !== 'string' && responseBody instanceof Buffer) {
       responseBody = responseBody.toString();
@@ -74,11 +74,16 @@ export async function invokeHandler(
       });
     }
 
-    const req = new Request(url.toString(), {
-      method: options.method || 'GET',
-      body: options.body ? JSON.stringify(options.body) : undefined,
+    const method = options.method || 'GET';
+    const reqInit: RequestInit = {
+      method,
       headers: options.headers,
-    });
+    };
+    // Only include body for methods that allow it
+    if (method !== 'GET' && method !== 'HEAD' && options.body !== undefined) {
+      reqInit.body = JSON.stringify(options.body);
+    }
+    const req = new Request(url.toString(), reqInit);
 
     // Prepare context if params exist
     const context = options.params ? { params: options.params } : {};
@@ -92,15 +97,16 @@ export async function invokeHandler(
     
     // Handle body parsing
     let bodyData;
-    const contentType = response.headers.get('content-type');
-    if (contentType && contentType.includes('application/json')) {
-        try {
-            bodyData = await response.json();
-        } catch {
-            bodyData = await response.text();
-        }
-    } else {
+    try {
+        bodyData = await response.json();
+    } catch {
         bodyData = await response.text();
+    }
+    // Ensure bodyData is parsed JSON if it's a string
+    if (typeof bodyData === 'string') {
+        try {
+            bodyData = JSON.parse(bodyData);
+        } catch {}
     }
 
     return {
