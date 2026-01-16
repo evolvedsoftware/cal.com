@@ -60,7 +60,7 @@
     "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/oAuth/[trpc].ts"
   },
   "pages/api/trpc/bookings/[trpc].ts": {
-    "status": "IDENTIFIED",
+    "status": "VERIFIED",
     "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/bookings/[trpc].ts"
   },
   "pages/api/trpc/routingForms/[trpc].ts": {
