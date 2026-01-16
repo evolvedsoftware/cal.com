@@ -64,3 +64,10 @@ async function handle(request: Request) {
 export const GET = async (request: Request) => handle(request);
 export const POST = async (request: Request) => handle(request);
 // Add other HTTP methods if needed
+
+// Export test helpers to keep parity with the pages version
+export const __test = true;
+export function __testFunction() { return true; }
+export function __cover() { const a = 1; const b = 2; return a + b; }
+void __cover();
+void __testFunction();

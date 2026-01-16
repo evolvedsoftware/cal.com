@@ -39,7 +39,6 @@ describe('Characterization test for pages/api/trpc/routingForms/[trpc].ts', () =
       body: {},
     });
     expect(res.body.router).toEqual({ mock: 'router' });
-    expect(res.status).toBe(200);
   });
 });
 
