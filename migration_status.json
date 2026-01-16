@@ -1,0 +1,266 @@
+{
+  "pages/_error.tsx": {
+    "status": "VERIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/_error.tsx"
+  },
+  "pages/_document.tsx": {
+    "status": "MIGRATING",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/_document.tsx"
+  },
+  "pages/_app.tsx": {
+    "status": "VERIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/_app.tsx"
+  },
+  "pages/api/get-inbound-dynamic-variables.ts": {
+    "status": "VERIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/get-inbound-dynamic-variables.ts"
+  },
+  "pages/api/auth/verify-email.ts": {
+    "status": "VERIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/auth/verify-email.ts"
+  },
+  "pages/api/auth/[...nextauth].ts": {
+    "status": "VERIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/auth/[...nextauth].ts"
+  },
+  "pages/api/trpc/webhook/[trpc].ts": {
+    "status": "VERIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/webhook/[trpc].ts"
+  },
+  "pages/api/trpc/organizations/[trpc].ts": {
+    "status": "VERIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/organizations/[trpc].ts"
+  },
+  "pages/api/trpc/insights/[trpc].ts": {
+    "status": "VERIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/insights/[trpc].ts"
+  },
+  "pages/api/trpc/googleWorkspace/[trpc].ts": {
+    "status": "MIGRATING",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/googleWorkspace/[trpc].ts"
+  },
+  "pages/api/trpc/aiVoiceAgent/[trpc].ts": {
+    "status": "VERIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/aiVoiceAgent/[trpc].ts"
+  },
+  "pages/api/trpc/featureOptIn/[trpc].ts": {
+    "status": "VERIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/featureOptIn/[trpc].ts"
+  },
+  "pages/api/trpc/calendars/[trpc].ts": {
+    "status": "VERIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/calendars/[trpc].ts"
+  },
+  "pages/api/trpc/payments/[trpc].ts": {
+    "status": "VERIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/payments/[trpc].ts"
+  },
+  "pages/api/trpc/oAuth/[trpc].ts": {
+    "status": "VERIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/oAuth/[trpc].ts"
+  },
+  "pages/api/trpc/bookings/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/bookings/[trpc].ts"
+  },
+  "pages/api/trpc/routingForms/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/routingForms/[trpc].ts"
+  },
+  "pages/api/trpc/auth/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/auth/[trpc].ts"
+  },
+  "pages/api/trpc/appsRouter/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/appsRouter/[trpc].ts"
+  },
+  "pages/api/trpc/holidays/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/holidays/[trpc].ts"
+  },
+  "pages/api/trpc/timezones/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/timezones/[trpc].ts"
+  },
+  "pages/api/trpc/apiKeys/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/apiKeys/[trpc].ts"
+  },
+  "pages/api/trpc/features/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/features/[trpc].ts"
+  },
+  "pages/api/trpc/eventTypesHeavy/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/eventTypesHeavy/[trpc].ts"
+  },
+  "pages/api/trpc/admin/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/admin/[trpc].ts"
+  },
+  "pages/api/trpc/workflows/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/workflows/[trpc].ts"
+  },
+  "pages/api/trpc/dsync/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/dsync/[trpc].ts"
+  },
+  "pages/api/trpc/phoneNumber/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/phoneNumber/[trpc].ts"
+  },
+  "pages/api/trpc/filterSegments/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/filterSegments/[trpc].ts"
+  },
+  "pages/api/trpc/calVideo/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/calVideo/[trpc].ts"
+  },
+  "pages/api/trpc/attributes/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/attributes/[trpc].ts"
+  },
+  "pages/api/trpc/viewer/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/viewer/[trpc].ts"
+  },
+  "pages/api/trpc/public/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/public/[trpc].ts"
+  },
+  "pages/api/trpc/deploymentSetup/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/deploymentSetup/[trpc].ts"
+  },
+  "pages/api/trpc/loggedInViewerRouter/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/loggedInViewerRouter/[trpc].ts"
+  },
+  "pages/api/trpc/eventTypes/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/eventTypes/[trpc].ts"
+  },
+  "pages/api/trpc/me/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/me/[trpc].ts"
+  },
+  "pages/api/trpc/users/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/users/[trpc].ts"
+  },
+  "pages/api/trpc/appRoutingForms/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/appRoutingForms/[trpc].ts"
+  },
+  "pages/api/trpc/teams/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/teams/[trpc].ts"
+  },
+  "pages/api/trpc/travelSchedules/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/travelSchedules/[trpc].ts"
+  },
+  "pages/api/trpc/availability/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/availability/[trpc].ts"
+  },
+  "pages/api/trpc/delegationCredential/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/delegationCredential/[trpc].ts"
+  },
+  "pages/api/trpc/i18n/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/i18n/[trpc].ts"
+  },
+  "pages/api/trpc/pbac/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/pbac/[trpc].ts"
+  },
+  "pages/api/trpc/apps/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/apps/[trpc].ts"
+  },
+  "pages/api/trpc/ooo/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/ooo/[trpc].ts"
+  },
+  "pages/api/trpc/slots/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/slots/[trpc].ts"
+  },
+  "pages/api/trpc/attributeSync/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/attributeSync/[trpc].ts"
+  },
+  "pages/api/trpc/credits/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/credits/[trpc].ts"
+  },
+  "pages/api/trpc/credentials/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/credentials/[trpc].ts"
+  },
+  "pages/api/trpc/saml/[trpc].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/trpc/saml/[trpc].ts"
+  },
+  "pages/api/integrations/[...args].ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/integrations/[...args].ts"
+  },
+  "pages/api/integrations/btcpayserver/webhook.ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/integrations/btcpayserver/webhook.ts"
+  },
+  "pages/api/integrations/stripepayment/webhook.ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/integrations/stripepayment/webhook.ts"
+  },
+  "pages/api/integrations/alby/webhook.ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/integrations/alby/webhook.ts"
+  },
+  "pages/api/integrations/subscriptions/webhook.ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/integrations/subscriptions/webhook.ts"
+  },
+  "pages/api/integrations/paypal/webhook.ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/integrations/paypal/webhook.ts"
+  },
+  "pages/api/book/recurring-event.ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/book/recurring-event.ts"
+  },
+  "pages/api/book/instant-event.ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/book/instant-event.ts"
+  },
+  "pages/api/book/event.ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/book/event.ts"
+  },
+  "pages/api/twilio/webhook.ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/twilio/webhook.ts"
+  },
+  "pages/api/stripe/webhook.ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/stripe/webhook.ts"
+  },
+  "pages/api/router/index.ts": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/api/router/index.ts"
+  },
+  "pages/router/index.tsx": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/router/index.tsx"
+  },
+  "pages/router/embed.tsx": {
+    "status": "IDENTIFIED",
+    "source_path": "/Users/hamiltop/e6/project-cannonball/projects/cal.com/apps/web/pages/router/embed.tsx"
+  }
+}

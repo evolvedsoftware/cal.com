@@ -1,4 +1,4 @@
-import { Prisma } from "../client";
+import { Prisma } from "../client/index.ts";
 
 export function excludePendingPaymentsExtension() {
   return Prisma.defineExtension({

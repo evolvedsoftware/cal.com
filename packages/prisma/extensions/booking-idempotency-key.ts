@@ -1,7 +1,7 @@
 import { v5 as uuidv5 } from "uuid";
 
-import { Prisma } from "../client";
-import { BookingStatus } from "../enums";
+import { Prisma } from "../client/index.ts";
+import { BookingStatus } from "../enums/index.ts";
 
 function generateIdempotencyKey({
   startTime,

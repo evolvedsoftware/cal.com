@@ -1,11 +1,11 @@
 import { PrismaPg } from "@prisma/adapter-pg";
 import { Pool } from "pg";
 
-import { bookingIdempotencyKeyExtension } from "./extensions/booking-idempotency-key";
-import { disallowUndefinedDeleteUpdateManyExtension } from "./extensions/disallow-undefined-delete-update-many";
-import { excludeLockedUsersExtension } from "./extensions/exclude-locked-users";
-import { excludePendingPaymentsExtension } from "./extensions/exclude-pending-payment-teams";
-import { PrismaClient, type Prisma } from "./generated/prisma/client";
+import { bookingIdempotencyKeyExtension } from "./extensions/booking-idempotency-key.ts";
+import { disallowUndefinedDeleteUpdateManyExtension } from "./extensions/disallow-undefined-delete-update-many.ts";
+import { excludeLockedUsersExtension } from "./extensions/exclude-locked-users.ts";
+import { excludePendingPaymentsExtension } from "./extensions/exclude-pending-payment-teams.ts";
+import { PrismaClient, type Prisma } from "./generated/prisma/client.ts";
 
 const connectionString = process.env.DATABASE_URL || "";
 const pool =
@@ -110,4 +110,4 @@ export type {
  * @deprecated Use named export `prisma` instead
  */
 export default prisma;
-export * from "./selects";
+export * from "./selects/index.ts";
